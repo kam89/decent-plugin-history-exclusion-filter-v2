@@ -2,7 +2,7 @@
 Enhance the "history_exclusion_filter" plugin by Damian.
 
 
-# Background
+## Background
 Just get my Decent DE1 Pro recently. Enabled the plugin "history_exclusion_fitler" by Damian, which suppose to exclude the cleaning / test / flush from the history, but seemed like not working.
 
 After investigation, notice the beverage_type is not matched. So I have enhanced the plugin to a v2, which ignore the case sensitive.
