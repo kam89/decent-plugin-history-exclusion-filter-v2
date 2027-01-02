@@ -24,3 +24,8 @@ After investigation, notice the beverage_type is not matched. So I have enhanced
 
 ## Special thanks
 - Many thanks to Damian to create the wonderful plugin.
+
+## No longer maintain
+- Posted the issue to Dcamp, and Damian reply and fixed the plugin at v1.5.
+[Dcamp's Post](https://decentespresso.com/dcamp/problems/bug-in-history-exclusion-filter-plugin/181771)
+<img src="images/dcamp_screenshot.jpeg" alt="Damian's reply" width="300">
